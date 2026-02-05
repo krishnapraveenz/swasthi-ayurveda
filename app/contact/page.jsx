@@ -150,7 +150,7 @@ export default function ContactPage() {
                             <div className={styles.formCard}>
                                 <h2 className={styles.formTitle}>Book a Consultation</h2>
                                 <p className={styles.formSubtitle}>
-                                    Fill out the form below and we'll get back to you within 24 hours
+                                    Fill out the form below and we&apos;ll get back to you within 24 hours
                                 </p>
 
                                 {submitStatus === 'success' && (
@@ -159,7 +159,7 @@ export default function ContactPage() {
                                             <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
                                             <polyline points="22 4 12 14.01 9 11.01" />
                                         </svg>
-                                        <p>Thank you! Your consultation request has been received. We'll contact you soon.</p>
+                                        <p>Thank you! Your consultation request has been received. We&apos;ll contact you soon.</p>
                                     </div>
                                 )}
 

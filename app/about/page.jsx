@@ -67,7 +67,7 @@ export default function AboutPage() {
                                 meets compassionate care.
                             </p>
                             <p>
-                                The word "Swasthi" means well-being and auspiciousness in Sanskrit—a
+                                The word &quot;Swasthi&quot; means well-being and auspiciousness in Sanskrit—a
                                 blessing for health and happiness. This philosophy guides everything
                                 we do, from the treatments we offer to the environment we create.
                             </p>
@@ -95,7 +95,7 @@ export default function AboutPage() {
                                 body and mind, and balance with the natural world around us.
                             </p>
                             <p>
-                                At Swasthi Ayurveda, we don't just treat symptoms; we work to
+                                At Swasthi Ayurveda, we don&apos;t just treat symptoms; we work to
                                 understand the root cause of imbalance in each individual. Through
                                 Panchakarma detoxification, specialized therapies, dietary guidance,
                                 and lifestyle modifications, we help restore harmony to your system.
